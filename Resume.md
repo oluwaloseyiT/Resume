@@ -18,7 +18,7 @@ Cloud and DevOps Engineer with hands-on experience configuring, securing, automa
 
 ## Professional Experience
 
-### Cloud and DevOps Engineer — Skill Schule
+### Cloud and DevOps Engineer — SSLABS
 **2024–Present · Lagos, Nigeria**
 
 - Deploy and configure hands-on Azure infrastructure, including virtual machines, networks, resource groups, App Service, and storage.
